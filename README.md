@@ -7,9 +7,8 @@ This repository distributes **binaries only**; see [Releases](../../releases). N
 | Platform | Requirements |
 |---|---|
 | Windows x86-64 | CPU with AVX2; AVX-512 is used when present |
+| Linux x86-64 | CPU with AVX2; AVX-512 is used when present; glibc 2.34 or later (tested on Ubuntu 24.04 only) |
 | macOS, Apple silicon | macOS 11 or later (tested on macOS 27 only); not notarised |
-
-Linux is not in this release.
 
 ## Use
 
